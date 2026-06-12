@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Growth Tracker</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div class="container">
+
+    <h1>📈 Team Growth Tracker</h1>
+
+    <input type="date" id="date">
+
+    <input type="number" id="day" placeholder="Enter Day">
+
+    <input type="text" id="name" placeholder="Enter Student Name">
+
+    <button onclick="addData()">Submit Project</button>
+
+    <h2 id="progress">Progress : 0%</h2>
+
+    <table>
+        <thead>
+            <tr>
+                <th>Date</th>
+                <th>Day</th>
+                <th>Name</th>
+                <th>Status</th>
+            </tr>
+        </thead>
+
+        <tbody id="tableBody">
+
+        </tbody>
+    </table>
+
+</div>
+
+<script src="script.js"></script>
+
+</body>
+</html>
